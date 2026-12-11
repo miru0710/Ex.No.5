@@ -2,6 +2,7 @@
 # EXP 5: Comparing Prompting Techniques Through Engineering Problem-Solving Scenarios
 
 Date:11/12/2026
+
 Register number:212225220063
 # Aim:To compare different prompting techniques and evaluate their effectiveness in solving real-world engineering problems by using a problem selected from a student's 3rd-year or final-year project work. 
 
